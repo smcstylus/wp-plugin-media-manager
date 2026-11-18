@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<ruleset name="SMCStylus Media Manager">
+	<description>WordPress Coding Standards for the plugin source and tests.</description>
+	<file>smcstylus-media-manager.php</file>
+	<file>uninstall.php</file>
+	<file>includes</file>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/test-results/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg name="parallel" value="8"/>
+	<arg value="sp"/>
+	<config name="ignore_warnings_on_exit" value="1"/>
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+		<exclude name="PEAR.NamingConventions.ValidClassName.Invalid"/>
+		<exclude name="Universal.Arrays.DisallowShortArraySyntax.Found"/>
+		<exclude name="Squiz.Commenting.FileComment.Missing"/>
+		<exclude name="Squiz.Commenting.ClassComment.Missing"/>
+		<exclude name="Squiz.Commenting.FunctionComment"/>
+		<exclude name="Squiz.Commenting.VariableComment.Missing"/>
+		<exclude name="Generic.Commenting.DocComment"/>
+		<exclude name="Generic.CodeAnalysis.UnusedFunctionParameter"/>
+		<exclude name="Generic.Formatting.MultipleStatementAlignment"/>
+		<exclude name="PEAR.Functions.FunctionCallSignature"/>
+		<exclude name="WordPress.Arrays.ArrayDeclarationSpacing"/>
+		<exclude name="WordPress.DB.DirectDatabaseQuery"/>
+		<exclude name="WordPress.DB.PreparedSQL.InterpolatedNotPrepared"/>
+		<exclude name="WordPress.DB.PreparedSQL.NotPrepared"/>
+		<exclude name="WordPress.WP.AlternativeFunctions"/>
+		<exclude name="WordPress.NamingConventions.ValidVariableName.UsedPropertyNotSnakeCase"/>
+		<exclude name="WordPress.Arrays.MultipleStatementAlignment"/>
+		<exclude name="WordPress.PHP.YodaConditions"/>
+		<exclude name="Squiz.PHP.DisallowSizeFunctionsInLoops"/>
+		<exclude name="Squiz.Commenting.VariableComment.MissingVar"/>
+		<exclude name="Squiz.Commenting.InlineComment.SpacingBefore"/>
+	</rule>
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="smc__manage_media_folders"/>
+				<element value="smc__create_media_folders"/>
+				<element value="smc__rename_media_folders"/>
+				<element value="smc__delete_media_folders"/>
+				<element value="smc__move_media_files"/>
+				<element value="smc__bulk_move_media_files"/>
+				<element value="smc__rollback_media_operations"/>
+				<element value="smc__view_media_operation_logs"/>
+				<element value="smc__manage_media_manager_settings"/>
+				<element value="smc__regenerate_media_thumbnails"/>
+				<element value="smc__register_media_orphans"/>
+			</property>
+		</properties>
+	</rule>
+	<config name="minimum_supported_wp_version" value="6.5"/>
+	<config name="testVersion" value="8.1-"/>
+</ruleset>

@@ -1,0 +1,17 @@
+node_modules/
+vendor/
+*.zip
+.phpunit.result.cache
+test-results/
+playwright-report/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/
+
+# project-continuity:start
+# Local drafts are never project history.
+.ai/*.draft.md
+# project-continuity:end

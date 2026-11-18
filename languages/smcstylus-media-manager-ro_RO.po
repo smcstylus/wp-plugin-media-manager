@@ -1,0 +1,1972 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCStylus Media Manager 1.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-media-"
+"manager\n"
+"POT-Creation-Date: 2026-11-22T08:12:02+00:00\n"
+"PO-Revision-Date: 2026-11-22T07:31:32+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smcstylus-media-manager\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-media-manager.php includes/Admin/SMC__Help_Page.php:43
+msgid "SMCStylus Media Manager"
+msgstr "SMCStylus Media Manager"
+
+#. Plugin URI of the plugin
+#: smcstylus-media-manager.php
+msgid "https://github.com/smcstylus/wp-plugin-media-manager"
+msgstr "https://github.com/smcstylus/wp-plugin-media-manager"
+
+#. Description of the plugin
+#: smcstylus-media-manager.php
+msgid ""
+"Provides physical media folder management for the WordPress Media Library."
+msgstr "Gestionează foldere fizice de media pentru Biblioteca Media WordPress."
+
+#. Author of the plugin
+#: smcstylus-media-manager.php
+msgid "Mihai Calin Simion"
+msgstr "Mihai Calin Simion"
+
+#. Author URI of the plugin
+#: smcstylus-media-manager.php
+msgid "https://smcstylus.com"
+msgstr "https://smcstylus.com"
+
+#: includes/Admin/SMC__Help_Page.php:32
+msgid "SMCStylus Media Manager Help"
+msgstr "Ajutor SMCStylus Media Manager"
+
+#: includes/Admin/SMC__Help_Page.php:33
+msgid "Media Manager Help"
+msgstr "Ajutor Media Manager"
+
+#: includes/Admin/SMC__Help_Page.php:45
+msgid "About"
+msgstr "Despre"
+
+#: includes/Admin/SMC__Help_Page.php:49
+msgid "Version"
+msgstr "Versiune"
+
+#: includes/Admin/SMC__Help_Page.php:53
+msgid "Author"
+msgstr "Autor"
+
+#: includes/Admin/SMC__Help_Page.php:57
+msgid "Website"
+msgstr "Site web"
+
+#: includes/Admin/SMC__Help_Page.php:61
+msgid "Support"
+msgstr "Suport"
+
+#: includes/Admin/SMC__Help_Page.php:68
+msgid ""
+"Provides physical media folder management under the WordPress uploads "
+"directory, Magento-style, with indexed folder filtering, upload routing, "
+"journaled moves, rollback, and URL redirects for moved media."
+msgstr ""
+"Gestionează foldere fizice de media în directorul de încărcări WordPress, în "
+"stil Magento, cu filtrare indexată pe foldere, direcționarea încărcărilor, "
+"mutări cu jurnal, rollback și redirecționări de URL pentru fișierele mutate."
+
+#: includes/Admin/SMC__Help_Page.php:75
+msgid "Shortcuts"
+msgstr "Scurtături"
+
+#: includes/Admin/SMC__Help_Page.php:77
+msgid ""
+"Media Library: use the folder sidebar for filtering, drag-and-drop moves, "
+"and operation progress."
+msgstr ""
+"Biblioteca Media: folosiți bara laterală de foldere pentru filtrare, mutări "
+"prin tragere și progresul operațiunilor."
+
+#: includes/Admin/SMC__Help_Page.php:78
+msgid ""
+"List view: use the folder filter dropdown and the Move to folder bulk action."
+msgstr ""
+"Vizualizarea listă: folosiți filtrul de foldere și acțiunea în masă „Mută în "
+"folder”."
+
+#: includes/Admin/SMC__Help_Page.php:79
+msgid ""
+"Upload destination: select a folder before uploading; without a selection, "
+"WordPress uses its normal uploads destination."
+msgstr ""
+"Destinația încărcării: alegeți un folder înainte de încărcare; fără alegere, "
+"WordPress folosește destinația obișnuită."
+
+#: includes/Admin/SMC__Help_Page.php:80
+msgid ""
+"Media Manager Settings: configure operations, upload processing, SVG "
+"support, thumbnail defaults, and uninstall behavior."
+msgstr ""
+"Setări Media Manager: configurați operațiunile, procesarea încărcărilor, "
+"suportul SVG, valorile implicite pentru miniaturi și comportamentul la "
+"dezinstalare."
+
+#: includes/Admin/SMC__Help_Page.php:81
+msgid ""
+"Regenerate Thumbnails: rebuild all images or only selected Media Library "
+"attachments with resumable progress."
+msgstr ""
+"Regenerare miniaturi: reconstruiți toate imaginile sau doar fișierele "
+"selectate din Biblioteca Media, cu progres reluabil."
+
+#: includes/Admin/SMC__Help_Page.php:86
+msgid "API for developers"
+msgstr "API pentru dezvoltatori"
+
+#: includes/Admin/SMC__Help_Page.php:94 src/media-library/App.js:357
+msgid "Scan library"
+msgstr "Scanează biblioteca"
+
+#: includes/Admin/SMC__Help_Page.php:97
+msgid ""
+"Scan library discovers upload directories, refreshes attachment-to-folder "
+"assignments, and creates a reconciliation report for missing or unregistered "
+"files. It does not move or delete media files."
+msgstr ""
+"Scanarea bibliotecii descoperă directoarele de încărcări, reîmprospătează "
+"alocările fișierelor în foldere și creează un raport de reconciliere pentru "
+"fișierele lipsă sau neînregistrate. Nu mută și nu șterge fișiere media."
+
+#: includes/Admin/SMC__Help_Page.php:104
+msgid "Operations and recovery"
+msgstr "Operațiuni și recuperare"
+
+#: includes/Admin/SMC__Help_Page.php:106
+msgid ""
+"Moves and non-empty folder renames are journaled operations with persistent "
+"progress."
+msgstr ""
+"Mutările și redenumirile de foldere nevide sunt operațiuni cu jurnal și "
+"progres păstrat."
+
+#: includes/Admin/SMC__Help_Page.php:107
+msgid ""
+"Cancel stops unclaimed work; completed rows remain recorded and can be "
+"rolled back."
+msgstr ""
+"Anularea oprește munca nepreluată; rândurile finalizate rămân înregistrate "
+"și pot fi anulate prin rollback."
+
+#: includes/Admin/SMC__Help_Page.php:108
+msgid ""
+"Resume continues pending or interrupted work from its journal instead of "
+"starting over."
+msgstr ""
+"Reluarea continuă munca în așteptare sau întreruptă din jurnal, în loc să o "
+"ia de la capăt."
+
+#: includes/Admin/SMC__Help_Page.php:109
+msgid ""
+"Rollback restores supported completed operations from their recorded pre-"
+"change state."
+msgstr ""
+"Rollback-ul restaurează operațiunile finalizate acceptate din starea "
+"înregistrată dinaintea schimbării."
+
+#: includes/Admin/SMC__Help_Page.php:110
+msgid ""
+"Download CSV exports the latest reconciliation findings for operational "
+"review."
+msgstr ""
+"Descărcarea CSV exportă ultimele constatări ale reconcilierii pentru "
+"verificare operațională."
+
+#: includes/Admin/SMC__Help_Page.php:113
+#: includes/Admin/SMC__Settings_Page.php:88
+msgid "Image uploads"
+msgstr "Încărcări de imagini"
+
+#: includes/Admin/SMC__Help_Page.php:115
+msgid ""
+"Raster uploads can keep their format or be converted to JPEG, PNG, WebP, or "
+"AVIF, subject to server image-library support."
+msgstr ""
+"Încărcările raster își pot păstra formatul sau pot fi convertite în JPEG, "
+"PNG, WebP ori AVIF, în funcție de suportul bibliotecii de imagini a "
+"serverului."
+
+#: includes/Admin/SMC__Help_Page.php:116
+msgid ""
+"Quality is applied during upload processing; the optional recovery copy "
+"preserves the uploaded source beside the processed file."
+msgstr ""
+"Calitatea se aplică la procesarea încărcării; copia opțională de recuperare "
+"păstrează sursa încărcată lângă fișierul procesat."
+
+#: includes/Admin/SMC__Help_Page.php:117
+msgid ""
+"SVG uploads pass through a strict sanitizer that removes scripts, event "
+"handlers, external references, and unsupported markup."
+msgstr ""
+"Încărcările SVG trec printr-un sanitizator strict care elimină scripturile, "
+"handlerele de evenimente, referințele externe și marcajul neacceptat."
+
+#: includes/Admin/SMC__Help_Page.php:120
+#: includes/Admin/SMC__Thumbnails_Page.php:40
+#: includes/Admin/SMC__Thumbnails_Page.php:70
+msgid "Regenerate Thumbnails"
+msgstr "Regenerează miniaturile"
+
+#: includes/Admin/SMC__Help_Page.php:123
+msgid ""
+"The built-in tool uses the image sizes registered by WordPress and the "
+"active theme/plugins. It supports individual, bulk-selected, or full-library "
+"runs, missing-or-changed-only mode, pause, resume, cancel, and interrupted-"
+"run recovery."
+msgstr ""
+"Instrumentul încorporat folosește dimensiunile de imagine înregistrate de "
+"WordPress și de tema/pluginurile active. Suportă rulări pentru o singură "
+"imagine, pentru o selecție sau pentru întreaga bibliotecă, modul doar lipsă "
+"sau modificat, pauză, reluare, anulare și recuperarea unei rulări întrerupte."
+
+#: includes/Admin/SMC__Help_Page.php:135
+msgid "REST API"
+msgstr "API REST"
+
+#: includes/Admin/SMC__Help_Page.php:136
+msgid "Method"
+msgstr "Metodă"
+
+#: includes/Admin/SMC__Help_Page.php:136
+msgid "Path"
+msgstr "Cale"
+
+#: includes/Admin/SMC__Help_Page.php:136
+msgid "Capability"
+msgstr "Capabilitate"
+
+#: includes/Admin/SMC__Help_Page.php:136 includes/Admin/SMC__Help_Page.php:141
+#: includes/Admin/SMC__Help_Page.php:146 includes/Admin/SMC__Help_Page.php:151
+msgid "Purpose"
+msgstr "Scop"
+
+#: includes/Admin/SMC__Help_Page.php:140
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+#: includes/Admin/SMC__Help_Page.php:141
+msgid "Command"
+msgstr "Comandă"
+
+#: includes/Admin/SMC__Help_Page.php:145
+msgid "Filters"
+msgstr "Filtre"
+
+#: includes/Admin/SMC__Help_Page.php:146
+msgid "Filter"
+msgstr "Filtru"
+
+#: includes/Admin/SMC__Help_Page.php:150
+msgid "Actions"
+msgstr "Acțiuni"
+
+#: includes/Admin/SMC__Help_Page.php:151
+#: includes/Admin/SMC__Orphans_Page.php:54
+msgid "Action"
+msgstr "Acțiune"
+
+#: includes/Admin/SMC__Help_Page.php:157
+msgid ""
+"REST requests use the WordPress REST cookie and nonce flow; send X-WP-Nonce "
+"or use apiFetch in authenticated admin screens."
+msgstr ""
+"Cererile REST folosesc fluxul WordPress cu cookie și nonce; trimiteți X-WP-"
+"Nonce sau folosiți apiFetch în ecranele de administrare autentificate."
+
+#: includes/Admin/SMC__Help_Page.php:190
+msgid "Read the folder tree."
+msgstr "Citește arborele de foldere."
+
+#: includes/Admin/SMC__Help_Page.php:191
+msgid "Create a folder."
+msgstr "Creează un folder."
+
+#: includes/Admin/SMC__Help_Page.php:192
+msgid "Rename a folder; non-empty folders become operations."
+msgstr "Redenumește un folder; folderele nevide devin operațiuni."
+
+#: includes/Admin/SMC__Help_Page.php:193
+msgid "Delete an empty folder."
+msgstr "Șterge un folder gol."
+
+#: includes/Admin/SMC__Help_Page.php:194
+msgid "Run one directory, attachment, or reconciliation sync chunk."
+msgstr ""
+"Rulează o bucată de sincronizare de directoare, fișiere sau reconciliere."
+
+#: includes/Admin/SMC__Help_Page.php:195
+msgid "Plan an attachment move operation."
+msgstr "Planifică o operațiune de mutare a fișierelor."
+
+#: includes/Admin/SMC__Help_Page.php:196
+msgid "Plan a bulk move operation."
+msgstr "Planifică o operațiune de mutare în masă."
+
+#: includes/Admin/SMC__Help_Page.php:197
+msgid "List recent operations."
+msgstr "Listează operațiunile recente."
+
+#: includes/Admin/SMC__Help_Page.php:198
+msgid "Read operation status and journal rows."
+msgstr "Citește starea operațiunii și rândurile din jurnal."
+
+#: includes/Admin/SMC__Help_Page.php:199
+msgid "Drive the next operation batch."
+msgstr "Rulează următorul lot al operațiunii."
+
+#: includes/Admin/SMC__Help_Page.php:200
+msgid "Cancel a running bulk move or reference rewrite safely."
+msgstr ""
+"Anulează în siguranță o mutare în masă sau o rescriere de referințe în curs."
+
+#: includes/Admin/SMC__Help_Page.php:201
+msgid "Rollback a supported operation."
+msgstr "Rollback pentru o operațiune acceptată."
+
+#: includes/Admin/SMC__Help_Page.php:202
+msgid "List regenerable image attachment IDs."
+msgstr "Listează ID-urile imaginilor care pot fi regenerate."
+
+#: includes/Admin/SMC__Help_Page.php:203
+msgid "Regenerate one attachment using the selected safety options."
+msgstr "Regenerează un fișier folosind opțiunile de siguranță alese."
+
+#: includes/Admin/SMC__Help_Page.php:206
+msgid "Discover folders, rebuild assignments, and reconcile the library."
+msgstr ""
+"Descoperă folderele, reconstruiește alocările și reconciliază biblioteca."
+
+#: includes/Admin/SMC__Help_Page.php:207
+msgid "Rebuild attachment folder assignments."
+msgstr "Reconstruiește alocările fișierelor în foldere."
+
+#: includes/Admin/SMC__Help_Page.php:208
+msgid "Export the indexed folder and attachment inventory."
+msgstr "Exportă inventarul indexat de foldere și fișiere."
+
+#: includes/Admin/SMC__Help_Page.php:209
+msgid "Plan, queue, or execute a journaled move tranche."
+msgstr "Planifică, pune în coadă sau execută un lot de mutări cu jurnal."
+
+#: includes/Admin/SMC__Help_Page.php:210
+msgid "List operations with status and progress filters."
+msgstr "Listează operațiunile cu filtre de stare și progres."
+
+#: includes/Admin/SMC__Help_Page.php:211
+msgid "Read persistent progress for one operation."
+msgstr "Citește progresul păstrat al unei operațiuni."
+
+#: includes/Admin/SMC__Help_Page.php:212
+msgid "Run or resume the next operation batch."
+msgstr "Rulează sau reia următorul lot al operațiunii."
+
+#: includes/Admin/SMC__Help_Page.php:213
+msgid "Cancel unclaimed rows in a running operation."
+msgstr "Anulează rândurile nepreluate dintr-o operațiune în curs."
+
+#: includes/Admin/SMC__Help_Page.php:214
+msgid "Rollback a supported completed or cancelled operation."
+msgstr "Rollback pentru o operațiune acceptată, finalizată sau anulată."
+
+#: includes/Admin/SMC__Help_Page.php:215
+msgid "Export operation detail as a table, JSON, or CSV."
+msgstr "Exportă detaliile operațiunii ca tabel, JSON sau CSV."
+
+#: includes/Admin/SMC__Help_Page.php:216
+msgid "Report reference changes without writing them."
+msgstr "Raportează schimbările de referințe fără a le scrie."
+
+#: includes/Admin/SMC__Help_Page.php:217
+msgid "Create a journaled reference rewrite operation."
+msgstr "Creează o operațiune de rescriere a referințelor cu jurnal."
+
+#: includes/Admin/SMC__Help_Page.php:218
+msgid "Apply a validated reference rewrite directly."
+msgstr "Aplică direct o rescriere de referințe validată."
+
+#: includes/Admin/SMC__Help_Page.php:219
+msgid "Restore references from a rewrite journal."
+msgstr "Restaurează referințele dintr-un jurnal de rescriere."
+
+#: includes/Admin/SMC__Help_Page.php:222
+msgid "Change the md5 verification threshold for moved files."
+msgstr "Schimbă pragul de verificare md5 pentru fișierele mutate."
+
+#: includes/Admin/SMC__Help_Page.php:223
+msgid "Enable the same-filesystem rename fast path."
+msgstr "Activează calea rapidă de redenumire pe același sistem de fișiere."
+
+#: includes/Admin/SMC__Help_Page.php:224
+msgid "Allow moves when the 404 redirect health check is not green."
+msgstr "Permite mutările când verificarea redirecționării 404 nu este verde."
+
+#: includes/Admin/SMC__Help_Page.php:225
+msgid "Change optimizer twin extensions included in move manifests."
+msgstr ""
+"Schimbă extensiile gemene ale optimizatoarelor incluse în manifestele de "
+"mutare."
+
+#: includes/Admin/SMC__Help_Page.php:226
+msgid "Enable the optional attachment meta mirror for interoperability."
+msgstr ""
+"Activează oglinda opțională a meta-ului fișierelor, pentru "
+"interoperabilitate."
+
+#: includes/Admin/SMC__Help_Page.php:229
+msgid "Fires after folder tree-affecting changes."
+msgstr "Se declanșează după schimbări care afectează arborele de foldere."
+
+#: includes/Admin/SMC__Help_Page.php:230
+msgid "Enqueues the upload.php media library bundle only on the media screen."
+msgstr ""
+"Încarcă pachetul bibliotecii media pentru upload.php doar pe ecranul media."
+
+#: includes/Admin/SMC__Help_Page.php:231
+msgid "Enqueues the media modal bridge when core prepares the media modal."
+msgstr ""
+"Încarcă puntea pentru fereastra media când nucleul pregătește fereastra "
+"media."
+
+#: includes/Admin/SMC__Media_Library_UI.php:106
+msgid "Filter by folder"
+msgstr "Filtrează după folder"
+
+#: includes/Admin/SMC__Media_Library_UI.php:112 src/media-library/App.js:467
+#: src/media-modal/FolderFilter.js:96
+msgid "All folders"
+msgstr "Toate folderele"
+
+#: includes/Admin/SMC__Media_Library_UI.php:120
+#: includes/Admin/SMC__Media_Library_UI.php:152
+#: includes/Admin/SMC__Media_Library_UI.php:305
+msgid "Root"
+msgstr "Rădăcină"
+
+#: includes/Admin/SMC__Media_Library_UI.php:143
+msgid "Destination folder for the Move to folder bulk action"
+msgstr "Folderul destinație pentru acțiunea în masă „Mută în folder”"
+
+#: includes/Admin/SMC__Media_Library_UI.php:148
+msgid "Move to folder…"
+msgstr "Mută în folder…"
+
+#: includes/Admin/SMC__Media_Library_UI.php:170
+msgid "Move to folder"
+msgstr "Mută în folder"
+
+#: includes/Admin/SMC__Media_Library_UI.php:281
+msgid "Folder"
+msgstr "Folder"
+
+#: includes/Admin/SMC__Media_Library_UI.php:369
+msgid "Bulk move queued. Progress appears in the folder panel."
+msgstr ""
+"Mutarea în masă a fost pusă în coadă. Progresul apare în panoul de foldere."
+
+#. translators: %d: number of moved media files.
+#: includes/Admin/SMC__Media_Library_UI.php:380
+#, php-format
+msgid "%d media file moved."
+msgid_plural "%d media files moved."
+msgstr[0] "%d fișier media mutat."
+msgstr[1] "%d fișiere media mutate."
+msgstr[2] "%d de fișiere media mutate."
+
+#. translators: 1: moved count, 2: failed count.
+#: includes/Admin/SMC__Media_Library_UI.php:394
+#, php-format
+msgid "%1$d media files moved; %2$d could not be moved."
+msgstr "%1$d fișiere media mutate; %2$d nu au putut fi mutate."
+
+#: includes/Admin/SMC__Media_Library_UI.php:404
+msgid "Media files could not be moved."
+msgstr "Fișierele media nu au putut fi mutate."
+
+#: includes/Admin/SMC__Media_Library_UI.php:406
+msgid "Choose a destination folder before running the bulk move."
+msgstr "Alegeți un folder destinație înainte de a rula mutarea în masă."
+
+#: includes/Admin/SMC__Orphans_Page.php:37
+#: includes/Admin/SMC__Orphans_Page.php:45
+msgid "Unregistered Media"
+msgstr "Media neînregistrată"
+
+#: includes/Admin/SMC__Orphans_Page.php:42
+#: includes/Admin/SMC__Orphans_Page.php:68
+msgid "You are not allowed to register media files."
+msgstr "Nu aveți dreptul să înregistrați fișiere media."
+
+#: includes/Admin/SMC__Orphans_Page.php:47
+msgid "The file was registered in the Media Library."
+msgstr "Fișierul a fost înregistrat în Biblioteca Media."
+
+#: includes/Admin/SMC__Orphans_Page.php:50
+msgid "The latest library scan did not report unregistered image files."
+msgstr ""
+"Ultima scanare a bibliotecii nu a raportat fișiere imagine neînregistrate."
+
+#: includes/Admin/SMC__Orphans_Page.php:53
+msgid ""
+"Registering creates a Media Library attachment and thumbnails. The original "
+"file stays in its current folder."
+msgstr ""
+"Înregistrarea creează un fișier în Biblioteca Media și miniaturile lui. "
+"Fișierul original rămâne în folderul în care se află."
+
+#: includes/Admin/SMC__Orphans_Page.php:54
+msgid "Relative path"
+msgstr "Cale relativă"
+
+#: includes/Admin/SMC__Orphans_Page.php:54
+msgid "Detected"
+msgstr "Detectat"
+
+#: includes/Admin/SMC__Orphans_Page.php:60
+msgid "Register"
+msgstr "Înregistrează"
+
+#: includes/Admin/SMC__Reconciliation_Export.php:50
+msgid "You are not allowed to download this report."
+msgstr "Nu aveți dreptul să descărcați acest raport."
+
+#: includes/Admin/SMC__Reconciliation_Export.php:73
+msgid "No completed reconciliation report is available."
+msgstr "Nu există niciun raport de reconciliere finalizat."
+
+#: includes/Admin/SMC__Reconciliation_Export.php:81
+msgid "The reconciliation CSV could not be created."
+msgstr "CSV-ul reconcilierii nu a putut fi creat."
+
+#: includes/Admin/SMC__Settings_Page.php:40
+#: includes/Admin/SMC__Settings_Page.php:41
+#: includes/Admin/SMC__Settings_Page.php:68
+msgid "Media Manager Settings"
+msgstr "Setări Media Manager"
+
+#: includes/Admin/SMC__Settings_Page.php:72
+msgid "Operations"
+msgstr "Operațiuni"
+
+#: includes/Admin/SMC__Settings_Page.php:75
+msgid "File verification"
+msgstr "Verificarea fișierelor"
+
+#: includes/Admin/SMC__Settings_Page.php:76
+msgid "Size only (fastest)"
+msgstr "Doar dimensiunea (cel mai rapid)"
+
+#: includes/Admin/SMC__Settings_Page.php:77
+msgid "Balanced hashes (recommended)"
+msgstr "Hash-uri echilibrate (recomandat)"
+
+#: includes/Admin/SMC__Settings_Page.php:78
+msgid "Full hash verification"
+msgstr "Verificare completă prin hash"
+
+#: includes/Admin/SMC__Settings_Page.php:80
+msgid "Background batch size"
+msgstr "Dimensiunea lotului în fundal"
+
+#: includes/Admin/SMC__Settings_Page.php:80
+msgid "Maximum items processed in one operation request."
+msgstr "Numărul maxim de elemente procesate într-o cerere a operațiunii."
+
+#: includes/Admin/SMC__Settings_Page.php:81
+msgid "Redirect retention (days)"
+msgstr "Păstrarea redirecționărilor (zile)"
+
+#: includes/Admin/SMC__Settings_Page.php:81
+msgid "Use 0 to keep redirects indefinitely."
+msgstr "Folosiți 0 pentru a păstra redirecționările la nesfârșit."
+
+#: includes/Admin/SMC__Settings_Page.php:82
+msgid "Operation history retention (days)"
+msgstr "Păstrarea istoricului operațiunilor (zile)"
+
+#: includes/Admin/SMC__Settings_Page.php:82
+msgid ""
+"Finished operations and their journal rows older than this are deleted every "
+"night. Use 0 to keep them indefinitely. Redirects are never deleted by this "
+"setting."
+msgstr ""
+"Operațiunile finalizate și rândurile lor din jurnal mai vechi decât această "
+"valoare se șterg în fiecare noapte. Folosiți 0 pentru a le păstra la "
+"nesfârșit. Redirecționările nu se șterg niciodată prin această setare."
+
+#: includes/Admin/SMC__Settings_Page.php:83
+msgid "Media Modal folder filter"
+msgstr "Filtrul de foldere din fereastra media"
+
+#: includes/Admin/SMC__Settings_Page.php:83
+msgid ""
+"Show folder controls inside the media picker used by posts, pages, and "
+"products."
+msgstr ""
+"Arată controalele de foldere în selectorul de media folosit de articole, "
+"pagini și produse."
+
+#: includes/Admin/SMC__Settings_Page.php:84
+msgid "Move WPML translations together by default"
+msgstr "Mută implicit împreună traducerile WPML"
+
+#: includes/Admin/SMC__Settings_Page.php:84
+msgid ""
+"When enabled, attachments linked as WPML translations follow the selected "
+"attachment."
+msgstr ""
+"Când e activat, fișierele legate ca traduceri WPML urmează fișierul ales."
+
+#: includes/Admin/SMC__Settings_Page.php:91
+msgid "Output format"
+msgstr "Formatul de ieșire"
+
+#: includes/Admin/SMC__Settings_Page.php:92
+msgid "Keep uploaded format"
+msgstr "Păstrează formatul încărcat"
+
+#: includes/Admin/SMC__Settings_Page.php:98
+msgid "Image quality"
+msgstr "Calitatea imaginii"
+
+#: includes/Admin/SMC__Settings_Page.php:98
+msgid ""
+"Used when WordPress processes raster uploads. Higher values preserve more "
+"detail and create larger files."
+msgstr ""
+"Se folosește când WordPress procesează încărcări raster. Valorile mai mari "
+"păstrează mai multe detalii și creează fișiere mai mari."
+
+#: includes/Admin/SMC__Settings_Page.php:99
+msgid "Keep the uploaded original as a recovery file"
+msgstr "Păstrează originalul încărcat ca fișier de recuperare"
+
+#: includes/Admin/SMC__Settings_Page.php:99
+msgid ""
+"Stores a uniquely named source copy and records it in attachment metadata."
+msgstr ""
+"Păstrează o copie sursă cu nume unic și o înregistrează în metadatele "
+"fișierului."
+
+#: includes/Admin/SMC__Settings_Page.php:100
+msgid "Enable sanitized SVG uploads"
+msgstr "Activează încărcările SVG sanitizate"
+
+#: includes/Admin/SMC__Settings_Page.php:100
+msgid ""
+"SVG files are accepted only after unsafe and unsupported markup is removed."
+msgstr ""
+"Fișierele SVG sunt acceptate doar după eliminarea marcajului nesigur și "
+"neacceptat."
+
+#: includes/Admin/SMC__Settings_Page.php:104
+msgid "Thumbnail regeneration"
+msgstr "Regenerarea miniaturilor"
+
+#: includes/Admin/SMC__Settings_Page.php:107
+msgid "Generate only missing or changed sizes by default"
+msgstr "Generează implicit doar dimensiunile lipsă sau modificate"
+
+#: includes/Admin/SMC__Settings_Page.php:108
+msgid "Delete metadata-listed sizes that are no longer registered"
+msgstr "Șterge dimensiunile din metadate care nu mai sunt înregistrate"
+
+#: includes/Admin/SMC__Settings_Page.php:112
+msgid "Role permissions"
+msgstr "Permisiuni pe roluri"
+
+#: includes/Admin/SMC__Settings_Page.php:113
+msgid "Administrators always retain every plugin permission."
+msgstr "Administratorii păstrează întotdeauna toate permisiunile pluginului."
+
+#: includes/Admin/SMC__Settings_Page.php:116
+msgid "Uninstall"
+msgstr "Dezinstalare"
+
+#: includes/Admin/SMC__Settings_Page.php:119
+msgid "When the plugin is deleted"
+msgstr "Când pluginul este șters"
+
+#: includes/Admin/SMC__Settings_Page.php:120
+msgid "Keep plugin data (recommended)"
+msgstr "Păstrează datele pluginului (recomandat)"
+
+#: includes/Admin/SMC__Settings_Page.php:121
+msgid "Remove plugin tables and settings; media files are never deleted"
+msgstr ""
+"Elimină tabelele și setările pluginului; fișierele media nu se șterg "
+"niciodată"
+
+#: includes/Admin/SMC__Settings_Page.php:155
+msgid "Enabled"
+msgstr "Activat"
+
+#: includes/Admin/SMC__Settings_Page.php:166
+msgid "Role"
+msgstr "Rol"
+
+#: includes/Admin/SMC__Thumbnails_Page.php:70
+msgid "Loading…"
+msgstr "Se încarcă…"
+
+#: includes/Admin/SMC__Thumbnails_Page.php:76
+#: includes/Admin/SMC__Thumbnails_Page.php:84
+#: includes/Admin/SMC__Thumbnails_Page.php:102
+msgid "Regenerate thumbnails"
+msgstr "Regenerează miniaturile"
+
+#: includes/Admin/SMC__Thumbnails_Page.php:100
+msgid "Thumbnails"
+msgstr "Miniaturi"
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:82
+#, php-format
+msgid ""
+"Indexed %1$d folders, %2$d attachments; %3$d folders marked missing; "
+"reconciliation found %4$d missing and %5$d unregistered files."
+msgstr ""
+"Indexate %1$d foldere, %2$d fișiere; %3$d foldere marcate ca lipsă; "
+"reconcilierea a găsit %4$d fișiere lipsă și %5$d neînregistrate."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:120
+#, php-format
+msgid "Re-indexed %1$d attachments; %2$d folders marked missing."
+msgstr "Reindexate %1$d fișiere; %2$d foldere marcate ca lipsă."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:163
+#, php-format
+msgid "Invalid format \"%s\". Use json or csv."
+msgstr "Format nevalid „%s”. Folosiți json sau csv."
+
+#: includes/CLI/SMC__Commands.php:171
+msgid "CSV export writes two files — provide --output=<path> as the base path."
+msgstr "Exportul CSV scrie două fișiere — indicați --output=<cale> ca bază."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:176
+#, php-format
+msgid ""
+"Exported %1$d folders and %2$d items to %3$s-folders.csv / %3$s-items.csv."
+msgstr ""
+"Exportate %1$d foldere și %2$d elemente în %3$s-folders.csv / %3$s-items.csv."
+
+#: includes/CLI/SMC__Commands.php:188
+msgid "Failed to encode export as JSON."
+msgstr "Exportul nu a putut fi codificat ca JSON."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:199 includes/CLI/SMC__Commands.php:959
+#: includes/CLI/SMC__Commands.php:1072
+#, php-format
+msgid "Could not open \"%s\" for writing."
+msgstr "„%s” nu a putut fi deschis pentru scriere."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:204
+#, php-format
+msgid "Exported %1$d folders and %2$d items to %3$s."
+msgstr "Exportate %1$d foldere și %2$d elemente în %3$s."
+
+#: includes/CLI/SMC__Commands.php:245
+msgid "Reference locator service is not available."
+msgstr "Serviciul de localizare a referințelor nu este disponibil."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:251 includes/CLI/SMC__Commands.php:325
+#: includes/CLI/SMC__Commands.php:423 includes/CLI/SMC__Commands.php:466
+#, php-format
+msgid "Invalid format \"%s\". Use table or json."
+msgstr "Format nevalid „%s”. Folosiți table sau json."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:265
+#, php-format
+msgid ""
+"Pairs: %1$d | replacements: %2$d | eligible: %3$d | skipped values: %4$d"
+msgstr ""
+"Perechi: %1$d | înlocuiri: %2$d | eligibile: %3$d | valori sărite: %4$d"
+
+#: includes/CLI/SMC__Commands.php:284
+msgid "No references found."
+msgstr "Nu s-au găsit referințe."
+
+#: includes/CLI/SMC__Commands.php:320 includes/CLI/SMC__Commands.php:373
+#: includes/CLI/SMC__Commands.php:789
+msgid "Reference rewriter service is not available."
+msgstr "Serviciul de rescriere a referințelor nu este disponibil."
+
+#: includes/CLI/SMC__Commands.php:337
+msgid "No references remain to rewrite."
+msgstr "Nu mai rămân referințe de rescris."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:343
+#, php-format
+msgid ""
+"Operation %1$s completed: %2$d rows rewritten (%3$d replacements), %4$d "
+"skipped, %5$d failed."
+msgstr ""
+"Operațiunea %1$s s-a încheiat: %2$d rânduri rescrise (%3$d înlocuiri), %4$d "
+"sărite, %5$d eșuate."
+
+#: includes/CLI/SMC__Commands.php:352
+msgid ""
+"More url_map mappings remain: run rewrite-dry-run and rewrite-apply again "
+"for the next pass."
+msgstr ""
+"Mai rămân mapări url_map: rulați din nou rewrite-dry-run și rewrite-apply "
+"pentru pasul următor."
+
+#: includes/CLI/SMC__Commands.php:378 includes/CLI/SMC__Commands.php:412
+#: includes/CLI/SMC__Commands.php:458 includes/CLI/SMC__Commands.php:712
+msgid "Batch runner service is not available."
+msgstr "Serviciul de rulare a loturilor nu este disponibil."
+
+#: includes/CLI/SMC__Commands.php:385
+msgid "The operation was planned, but no background driver could be armed."
+msgstr ""
+"Operațiunea a fost planificată, dar nu s-a putut arma niciun executor în "
+"fundal."
+
+#. translators: %s: operation ID.
+#: includes/CLI/SMC__Commands.php:390
+#, php-format
+msgid "Operation %s planned and queued."
+msgstr "Operațiunea %s a fost planificată și pusă în coadă."
+
+#. translators: %s: operation ID.
+#: includes/CLI/SMC__Commands.php:392
+#, php-format
+msgid "Operation %s planned."
+msgstr "Operațiunea %s a fost planificată."
+
+#: includes/CLI/SMC__Commands.php:416 includes/CLI/SMC__Commands.php:462
+#: includes/CLI/SMC__Commands.php:651 includes/CLI/SMC__Commands.php:716
+#: includes/CLI/SMC__Commands.php:743
+msgid "Provide an operation ID."
+msgstr "Indicați un ID de operațiune."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:436
+#, php-format
+msgid "Operation %1$s: %2$s; completed %3$d, failed %4$d, pending %5$d."
+msgstr ""
+"Operațiunea %1$s: %2$s; finalizate %3$d, eșuate %4$d, în așteptare %5$d."
+
+#: includes/CLI/SMC__Commands.php:438
+msgid "finished"
+msgstr "încheiată"
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:479
+#, php-format
+msgid "%1$s | %2$s | phase: %3$s | %4$d/%5$d complete | %6$d failed"
+msgstr "%1$s | %2$s | faza: %3$s | %4$d/%5$d finalizate | %6$d eșuate"
+
+#: includes/CLI/SMC__Commands.php:516
+msgid "Move services are not available."
+msgstr "Serviciile de mutare nu sunt disponibile."
+
+#: includes/CLI/SMC__Commands.php:521
+msgid "Provide at least one positive attachment ID."
+msgstr "Indicați cel puțin un ID de fișier pozitiv."
+
+#: includes/CLI/SMC__Commands.php:526
+msgid "Use either --queue or --execute, not both."
+msgstr "Folosiți fie --queue, fie --execute, nu ambele."
+
+#. translators: 1: number of attachments, 2: folder ID.
+#: includes/CLI/SMC__Commands.php:534
+#, php-format
+msgid "Plan and execute a physical move for %1$d attachment(s) to folder %2$d?"
+msgstr ""
+"Planificați și executați mutarea fizică a %1$d fișier(e) în folderul %2$d?"
+
+#. translators: 1: number of attachments, 2: folder ID.
+#: includes/CLI/SMC__Commands.php:536
+#, php-format
+msgid "Plan and queue a physical move for %1$d attachment(s) to folder %2$d?"
+msgstr ""
+"Planificați și puneți în coadă mutarea fizică a %1$d fișier(e) în folderul "
+"%2$d?"
+
+#. translators: 1: number of attachments, 2: folder ID.
+#: includes/CLI/SMC__Commands.php:538
+#, php-format
+msgid "Plan a physical move for %1$d attachment(s) to folder %2$d?"
+msgstr "Planificați mutarea fizică a %1$d fișier(e) în folderul %2$d?"
+
+#: includes/CLI/SMC__Commands.php:550
+msgid "--move-translations must be true or false."
+msgstr "--move-translations trebuie să fie true sau false."
+
+#: includes/CLI/SMC__Commands.php:564
+msgid "The move was planned, but no background driver could be armed."
+msgstr ""
+"Mutarea a fost planificată, dar nu s-a putut arma niciun executor în fundal."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:588
+#, php-format
+msgid ""
+"Move operation %1$s %2$s. Inspect it with: wp smcstylus-media-manager "
+"operation-report %1$s"
+msgstr ""
+"Operațiunea de mutare %1$s %2$s. Verificați-o cu: wp smcstylus-media-manager "
+"operation-report %1$s"
+
+#: includes/CLI/SMC__Commands.php:607 includes/CLI/SMC__Commands.php:647
+msgid "Operation report service is not available."
+msgstr "Serviciul de raportare a operațiunilor nu este disponibil."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:684
+#, php-format
+msgid "%1$s | %2$s | %3$s | %4$d/%5$d done | %6$d failed"
+msgstr "%1$s | %2$s | %3$s | %4$d/%5$d făcute | %6$d eșuate"
+
+#: includes/CLI/SMC__Commands.php:694
+msgid "No journal rows."
+msgstr "Nu există rânduri în jurnal."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:728
+#, php-format
+msgid "Cancellation requested for operation %s."
+msgstr "S-a cerut anularea operațiunii %s."
+
+#: includes/CLI/SMC__Commands.php:739
+msgid "Rollback service is not available."
+msgstr "Serviciul de rollback nu este disponibil."
+
+#: includes/CLI/SMC__Commands.php:753
+#: includes/REST/SMC__Operations_Controller.php:323
+msgid ""
+"This operation is still running. Wait for it to finish before rolling it "
+"back."
+msgstr ""
+"Această operațiune încă rulează. Așteptați să se încheie înainte de rollback."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:757 includes/CLI/SMC__Commands.php:796
+#, php-format
+msgid "Rollback operation %s?"
+msgstr "Rollback pentru operațiunea %s?"
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:769 includes/CLI/SMC__Commands.php:803
+#, php-format
+msgid "Rolled back %1$d rows; %2$d rows could not be restored."
+msgstr "Rollback pentru %1$d rânduri; %2$d rânduri nu au putut fi restaurate."
+
+#: includes/CLI/SMC__Commands.php:793
+msgid "Provide the reference rewrite operation ID."
+msgstr "Indicați ID-ul operațiunii de rescriere a referințelor."
+
+#: includes/CLI/SMC__Commands.php:816 includes/CLI/SMC__Commands.php:853
+#: includes/CLI/SMC__Commands.php:866
+msgid "Thumbnail queue service is not available."
+msgstr "Serviciul cozii de miniaturi nu este disponibil."
+
+#: includes/CLI/SMC__Commands.php:820
+msgid "Provide attachment IDs or use --all."
+msgstr "Indicați ID-uri de fișiere sau folosiți --all."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:831
+#, php-format
+msgid "Queued %d images for background regeneration."
+msgstr "%d imagini au fost puse în coadă pentru regenerare în fundal."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:840
+#, php-format
+msgid "%1$d/%2$d processed; %3$d failed."
+msgstr "%1$d/%2$d procesate; %3$d eșuate."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:842
+#, php-format
+msgid ""
+"Regeneration complete: %1$d generated, %2$d skipped, %3$d deleted, %4$d "
+"failed."
+msgstr ""
+"Regenerare încheiată: %1$d generate, %2$d sărite, %3$d șterse, %4$d eșuate."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:869
+#, php-format
+msgid "Thumbnail queue is %1$s after %2$d processed items."
+msgstr "Coada de miniaturi este %1$s după %2$d elemente procesate."
+
+#: includes/CLI/SMC__Commands.php:881
+msgid "Orphan registrar service is not available."
+msgstr "Serviciul de înregistrare a fișierelor orfane nu este disponibil."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:888
+#, php-format
+msgid "Registered attachment %1$d from %2$s."
+msgstr "Fișierul %1$d a fost înregistrat din %2$s."
+
+#: includes/CLI/SMC__Commands.php:971
+msgid "Provide --to-folder=<id> as a whole number (0 is the Root folder)."
+msgstr "Indicați --to-folder=<id> ca număr întreg (0 este folderul Rădăcină)."
+
+#. translators: %d: number of rows.
+#: includes/CLI/SMC__Commands.php:1002
+#, php-format
+msgid "%d row(s) failed. Inspect them with operation-report."
+msgstr "%d rând(uri) au eșuat. Verificați-le cu operation-report."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:1024
+#, php-format
+msgid "Invalid format \"%1$s\". Use %2$s."
+msgstr "Format nevalid „%1$s”. Folosiți %2$s."
+
+#: includes/CLI/SMC__Commands.php:1030
+msgid "Failed to encode the report."
+msgstr "Raportul nu a putut fi codificat."
+
+#. translators: Values such as counts, operation IDs, formats or file paths.
+#: includes/CLI/SMC__Commands.php:1037 includes/CLI/SMC__Commands.php:1065
+#, php-format
+msgid "Report written to %s."
+msgstr "Raportul a fost scris în %s."
+
+#: includes/CLI/SMC__Commands.php:1044 includes/CLI/SMC__Commands.php:1058
+msgid "Failed to create the CSV report."
+msgstr "Raportul CSV nu a putut fi creat."
+
+#: includes/Filesystem/SMC__File_Manifest_Builder.php:73
+msgid "This attachment has no attached file."
+msgstr "Acest fișier nu are un fișier atașat."
+
+#: includes/Filesystem/SMC__File_Manifest_Builder.php:81
+msgid "The attached file path recorded for this attachment is not valid."
+msgstr "Calea fișierului înregistrată pentru acest atașament nu este validă."
+
+#. translators: %s: file name.
+#: includes/Filesystem/SMC__File_Manifest_Builder.php:92
+#, php-format
+msgid "The original file \"%s\" for this attachment is missing from disk."
+msgstr "Fișierul original „%s” al acestui atașament lipsește de pe disc."
+
+#. translators: %s: file name.
+#: includes/Filesystem/SMC__File_Mover.php:72
+#: includes/Filesystem/SMC__File_Mover.php:157
+#, php-format
+msgid "A file named \"%s\" already exists in the destination folder."
+msgstr "Un fișier numit „%s” există deja în folderul destinație."
+
+#: includes/Filesystem/SMC__File_Mover.php:109
+msgid "The destination folder could not be created."
+msgstr "Folderul destinație nu a putut fi creat."
+
+#. translators: %s: file name.
+#: includes/Filesystem/SMC__File_Mover.php:174
+#, php-format
+msgid "The file \"%s\" could not be copied to the destination folder."
+msgstr "Fișierul „%s” nu a putut fi copiat în folderul destinație."
+
+#: includes/Filesystem/SMC__File_Mover.php:319
+msgid "A file path in this operation is not valid."
+msgstr "O cale de fișier din această operațiune nu este validă."
+
+#. translators: %s: file name.
+#: includes/Filesystem/SMC__File_Mover.php:333
+#, php-format
+msgid "The copied file \"%s\" failed integrity verification."
+msgstr "Fișierul copiat „%s” a picat verificarea de integritate."
+
+#. translators: %s: human-readable size, e.g. "24 MB".
+#: includes/Filesystem/SMC__Free_Space_Preflight.php:72
+#, php-format
+msgid ""
+"There is not enough free disk space for this operation: it needs "
+"approximately %s free (the files are copied before the originals are "
+"removed)."
+msgstr ""
+"Nu există suficient spațiu liber pe disc pentru această operațiune: are "
+"nevoie de aproximativ %s liberi (fișierele se copiază înainte de a fi șterse "
+"originalele)."
+
+#: includes/Folders/SMC__Folder_Repository.php:61
+#: includes/Folders/SMC__Folder_Repository.php:90
+#: includes/Folders/SMC__Folder_Repository.php:246
+#: includes/Operations/SMC__Move_Engine.php:313
+msgid "A folder with this name already exists here."
+msgstr "Aici există deja un folder cu acest nume."
+
+#: includes/Folders/SMC__Folder_Repository.php:68
+msgid "The folder could not be created on the filesystem."
+msgstr "Folderul nu a putut fi creat pe sistemul de fișiere."
+
+#: includes/Folders/SMC__Folder_Repository.php:95
+msgid "The folder could not be saved to the index."
+msgstr "Folderul nu a putut fi salvat în index."
+
+#: includes/Folders/SMC__Folder_Repository.php:193
+msgid "The folder could not be removed from the filesystem."
+msgstr "Folderul nu a putut fi șters de pe sistemul de fișiere."
+
+#: includes/Folders/SMC__Folder_Repository.php:254
+msgid "The folder could not be renamed on the filesystem."
+msgstr "Folderul nu a putut fi redenumit pe sistemul de fișiere."
+
+#: includes/Folders/SMC__Folder_Repository.php:373
+msgid ""
+"Only empty folders can be deleted or renamed in this version; handling non-"
+"empty folders arrives with the move engine."
+msgstr ""
+"În această versiune pot fi șterse sau redenumite doar folderele goale; "
+"folderele nevide vor fi tratate odată cu motorul de mutare."
+
+#: includes/Folders/SMC__Folder_Repository.php:380
+#: includes/Operations/SMC__Move_Engine.php:1388
+#: includes/Security/SMC__Path_Validator.php:107
+msgid "The provided folder path is not valid."
+msgstr "Calea de folder indicată nu este validă."
+
+#: includes/Media/SMC__Attachment_Query_Filter.php:143
+msgid ""
+"Limit results to attachments in a media manager folder. Accepts a folder id "
+"(0 = Root), or \"id:recursive\" to include descendants."
+msgstr ""
+"Limitează rezultatele la fișierele dintr-un folder al managerului media. "
+"Acceptă un id de folder (0 = Rădăcină) sau „id:recursive” pentru a include "
+"și descendenții."
+
+#: includes/Media/SMC__Orphan_Registrar.php:32
+msgid "Provide a file path inside uploads."
+msgstr "Indicați o cale de fișier din directorul de încărcări."
+
+#: includes/Media/SMC__Orphan_Registrar.php:37
+msgid ""
+"Files in this folder belong to WordPress or to another plugin and are not "
+"registered."
+msgstr ""
+"Fișierele din acest folder aparțin WordPress sau altui plugin și nu se "
+"înregistrează."
+
+#: includes/Media/SMC__Orphan_Registrar.php:43
+msgid "The file does not exist inside the uploads directory."
+msgstr "Fișierul nu există în directorul de încărcări."
+
+#: includes/Media/SMC__Orphan_Registrar.php:57
+msgid "This file is already registered in the Media Library."
+msgstr "Acest fișier este deja înregistrat în Biblioteca Media."
+
+#: includes/Media/SMC__Orphan_Registrar.php:63
+msgid "Only supported image files can be registered."
+msgstr "Pot fi înregistrate doar fișiere imagine acceptate."
+
+#: includes/Media/SMC__Svg_Sanitizer.php:119
+msgid "The SVG file is invalid or contains unsupported unsafe markup."
+msgstr "Fișierul SVG este nevalid sau conține marcaj nesigur neacceptat."
+
+#: includes/Media/SMC__Thumbnail_Queue.php:60
+msgid "A thumbnail regeneration queue is already running."
+msgstr "O coadă de regenerare a miniaturilor rulează deja."
+
+#: includes/Media/SMC__Thumbnail_Queue.php:67
+msgid "None of the selected files can have its thumbnails regenerated."
+msgstr "Pentru niciunul dintre fișierele selectate nu se pot regenera miniaturile."
+
+#: includes/Media/SMC__Thumbnail_Regenerator.php:56
+msgid "This attachment cannot have thumbnails regenerated."
+msgstr "Pentru acest fișier nu se pot regenera miniaturi."
+
+#: includes/Media/SMC__Thumbnail_Regenerator.php:121
+msgid "WordPress could not generate image metadata."
+msgstr "WordPress nu a putut genera metadatele imaginii."
+
+#: includes/Media/SMC__Thumbnail_Regenerator.php:151
+msgid ""
+"The folder of this attachment is being moved or renamed. Try again in a few "
+"minutes."
+msgstr ""
+"Folderul acestui fișier este mutat sau redenumit chiar acum. Încercați din "
+"nou peste câteva minute."
+
+#: includes/Operations/SMC__Attachment_Db_Updater.php:296
+msgid "The attachment records could not be updated and the move was aborted."
+msgstr ""
+"Înregistrările fișierului nu au putut fi actualizate și mutarea a fost "
+"oprită."
+
+#: includes/Operations/SMC__Batch_Runner.php:68
+msgid "The requested operation cannot be driven by the batch runner."
+msgstr "Operațiunea cerută nu poate fi rulată de executorul de loturi."
+
+#: includes/Operations/SMC__Batch_Runner.php:112
+#: includes/Operations/SMC__Batch_Runner.php:237
+#: includes/REST/SMC__Operations_Controller.php:414
+msgid "The requested operation does not exist."
+msgstr "Operațiunea cerută nu există."
+
+#: includes/Operations/SMC__Batch_Runner.php:119
+msgid "This operation type cannot be cancelled."
+msgstr "Acest tip de operațiune nu poate fi anulat."
+
+#: includes/Operations/SMC__Batch_Runner.php:125
+msgid "This operation has already finished."
+msgstr "Această operațiune s-a încheiat deja."
+
+#: includes/Operations/SMC__Move_Engine.php:132
+msgid ""
+"The redirect safety net is not verified. Run the health check from the "
+"settings before moving files."
+msgstr ""
+"Plasa de siguranță pentru redirecționări nu este verificată. Rulați "
+"verificarea din setări înainte de a muta fișiere."
+
+#: includes/Operations/SMC__Move_Engine.php:171
+#: includes/Operations/SMC__Move_Engine.php:378
+#: includes/Operations/SMC__Move_Engine.php:1346
+#: includes/Operations/SMC__Rollback_Engine.php:373
+msgid ""
+"Another operation is currently working with one of the affected folders. "
+"Please try again in a few minutes."
+msgstr ""
+"O altă operațiune lucrează chiar acum cu unul dintre folderele afectate. "
+"Încercați din nou peste câteva minute."
+
+#: includes/Operations/SMC__Move_Engine.php:200
+#: includes/Operations/SMC__Move_Engine.php:221
+msgid "The move operation could not be recorded. No files were changed."
+msgstr ""
+"Operațiunea de mutare nu a putut fi înregistrată. Niciun fișier nu a fost "
+"schimbat."
+
+#: includes/Operations/SMC__Move_Engine.php:210
+msgid ""
+"The move operation lost its folder lock while being recorded. No files were "
+"changed."
+msgstr ""
+"Operațiunea de mutare a pierdut blocarea folderului în timpul înregistrării. "
+"Niciun fișier nu a fost schimbat."
+
+#: includes/Operations/SMC__Move_Engine.php:287
+msgid ""
+"The redirect safety net is not verified. Run the health check from the "
+"settings before renaming folders that contain files."
+msgstr ""
+"Plasa de siguranță pentru redirecționări nu este verificată. Rulați "
+"verificarea din setări înainte de a redenumi foldere care conțin fișiere."
+
+#. translators: 1: number of files, 2: list of up to ten file paths.
+#: includes/Operations/SMC__Move_Engine.php:352
+#, php-format
+msgid ""
+"This folder contains %1$d file that does not belong to a Media Library "
+"attachment, so renaming the folder would break its URL: %2$s. Nothing was "
+"changed. Register or move that file first."
+msgid_plural ""
+"This folder contains %1$d files that do not belong to a Media Library "
+"attachment, so renaming the folder would break their URLs: %2$s. Nothing was "
+"changed. Register or move those files first."
+msgstr[0] ""
+"Acest folder conține %1$d fișier care nu aparține niciunui atașament din "
+"Biblioteca Media, deci redenumirea folderului i-ar rupe URL-ul: %2$s. Nimic "
+"nu a fost schimbat. Înregistrați sau mutați mai întâi acel fișier."
+msgstr[1] ""
+"Acest folder conține %1$d fișiere care nu aparțin niciunui atașament din "
+"Biblioteca Media, deci redenumirea folderului le-ar rupe URL-urile: %2$s. "
+"Nimic nu a fost schimbat. Înregistrați sau mutați mai întâi acele fișiere."
+msgstr[2] ""
+"Acest folder conține %1$d de fișiere care nu aparțin niciunui atașament din "
+"Biblioteca Media, deci redenumirea folderului le-ar rupe URL-urile: %2$s. "
+"Nimic nu a fost schimbat. Înregistrați sau mutați mai întâi acele fișiere."
+
+#: includes/Operations/SMC__Move_Engine.php:465
+msgid "The requested move operation could not be found."
+msgstr "Operațiunea de mutare cerută nu a fost găsită."
+
+#: includes/Operations/SMC__Move_Engine.php:484
+#: includes/Operations/SMC__Move_Engine.php:509
+msgid "The move operation no longer owns every required folder lock."
+msgstr ""
+"Operațiunea de mutare nu mai deține toate blocările de folder necesare."
+
+#: includes/Operations/SMC__Move_Engine.php:1073
+msgid "The folder contents could not be read, so the folder was not renamed."
+msgstr ""
+"Conținutul folderului nu a putut fi citit, deci folderul nu a fost redenumit."
+
+#: includes/Operations/SMC__Move_Engine.php:1084
+msgid "The rename operation could not be recorded. No files were changed."
+msgstr ""
+"Operațiunea de redenumire nu a putut fi înregistrată. Niciun fișier nu a "
+"fost schimbat."
+
+#: includes/Operations/SMC__Operation_Report.php:50
+msgid "The requested media operation was not found."
+msgstr "Operațiunea media cerută nu a fost găsită."
+
+#: includes/Operations/SMC__Rollback_Engine.php:101
+#: includes/Rewrite/SMC__Reference_Rewriter.php:416
+msgid "The journal row for this rollback could not be found."
+msgstr "Rândul din jurnal pentru acest rollback nu a fost găsit."
+
+#: includes/Operations/SMC__Rollback_Engine.php:118
+#: includes/Operations/SMC__Rollback_Engine.php:719
+msgid "This journal row is not in a state that can be rolled back."
+msgstr ""
+"Acest rând din jurnal nu este într-o stare în care se poate face rollback."
+
+#: includes/Operations/SMC__Rollback_Engine.php:126
+msgid ""
+"This attachment has been moved or changed since the operation, so the "
+"operation cannot be rolled back."
+msgstr ""
+"Acest fișier a fost mutat sau modificat după operațiune, deci operațiunea nu "
+"poate fi restaurată prin rollback."
+
+#: includes/Operations/SMC__Rollback_Engine.php:144
+msgid "A file path in this rollback is not valid."
+msgstr "O cale de fișier din acest rollback nu este validă."
+
+#. translators: %s: file name.
+#: includes/Operations/SMC__Rollback_Engine.php:156
+#, php-format
+msgid ""
+"The moved file \"%s\" is no longer at its destination and cannot be rolled "
+"back."
+msgstr ""
+"Fișierul mutat „%s” nu mai este la destinație și nu poate fi restaurat prin "
+"rollback."
+
+#. translators: %s: file name.
+#: includes/Operations/SMC__Rollback_Engine.php:174
+#, php-format
+msgid ""
+"The original location of \"%s\" has been overwritten since the move — "
+"rollback refused."
+msgstr ""
+"Locația originală a lui „%s” a fost suprascrisă după mutare — rollback "
+"refuzat."
+
+#. translators: %s: file name.
+#: includes/Operations/SMC__Rollback_Engine.php:222
+#, php-format
+msgid ""
+"The file \"%s\" could not be verifiably restored to its original location."
+msgstr "Fișierul „%s” nu a putut fi restaurat verificat în locația originală."
+
+#: includes/Operations/SMC__Rollback_Engine.php:244
+#: includes/Operations/SMC__Rollback_Engine.php:266
+#: includes/Operations/SMC__Rollback_Engine.php:313
+#: includes/Operations/SMC__Rollback_Engine.php:734
+#: includes/Operations/SMC__Rollback_Engine.php:755
+#: includes/Operations/SMC__Rollback_Engine.php:789
+msgid "The attachment records could not be restored."
+msgstr "Înregistrările fișierului nu au putut fi restaurate."
+
+#: includes/Operations/SMC__Rollback_Engine.php:361
+msgid "The reference rewrite rollback service is not available."
+msgstr ""
+"Serviciul de rollback pentru rescrierea referințelor nu este disponibil."
+
+#: includes/Operations/SMC__Rollback_Engine.php:463
+#: includes/Rewrite/SMC__Reference_Rewriter.php:307
+msgid "The requested operation has no journal rows to roll back."
+msgstr "Operațiunea cerută nu are rânduri în jurnal pentru rollback."
+
+#: includes/Operations/SMC__Rollback_Engine.php:526
+msgid "This operation is not in a state that can be rolled back."
+msgstr ""
+"Această operațiune nu este într-o stare în care se poate face rollback."
+
+#: includes/Operations/SMC__Rollback_Engine.php:540
+msgid "This operation still has unfinished items and cannot be rolled back."
+msgstr ""
+"Această operațiune are încă elemente nefinalizate și nu poate fi anulată "
+"prin rollback."
+
+#. translators: 1: number of attachments, 2: list of up to ten attachment IDs.
+#: includes/Operations/SMC__Rollback_Engine.php:554
+#, php-format
+msgid ""
+"%1$d attachment was added to the renamed folder after the rename (ID: %2$s), "
+"so the rename cannot be rolled back without breaking it. Nothing was "
+"changed. Move it out of the folder first."
+msgid_plural ""
+"%1$d attachments were added to the renamed folder after the rename (IDs: "
+"%2$s), so the rename cannot be rolled back without breaking them. Nothing "
+"was changed. Move them out of the folder first."
+msgstr[0] ""
+"%1$d fișier a fost adăugat în folderul redenumit după redenumire (ID: %2$s), "
+"deci redenumirea nu poate fi restaurată prin rollback fără a-l strica. Nimic "
+"nu a fost schimbat. Mutați-l mai întâi din folder."
+msgstr[1] ""
+"%1$d fișiere au fost adăugate în folderul redenumit după redenumire (ID-uri: "
+"%2$s), deci redenumirea nu poate fi restaurată prin rollback fără a le "
+"strica. Nimic nu a fost schimbat. Mutați-le mai întâi din folder."
+msgstr[2] ""
+"%1$d de fișiere au fost adăugate în folderul redenumit după redenumire (ID-"
+"uri: %2$s), deci redenumirea nu poate fi restaurată prin rollback fără a le "
+"strica. Nimic nu a fost schimbat. Mutați-le mai întâi din folder."
+
+#: includes/Operations/SMC__Rollback_Engine.php:574
+msgid ""
+"A folder or file with the original name exists again, so the rename cannot "
+"be rolled back. Nothing was changed. Rename or remove it first."
+msgstr ""
+"Există din nou un folder sau un fișier cu numele original, deci redenumirea "
+"nu poate fi restaurată prin rollback. Nimic nu a fost schimbat. Redenumiți-l "
+"sau ștergeți-l mai întâi."
+
+#: includes/Operations/SMC__Rollback_Engine.php:602
+msgid "The folder could not be renamed back on the filesystem."
+msgstr "Folderul nu a putut fi redenumit înapoi pe sistemul de fișiere."
+
+#: includes/Operations/SMC__Rollback_Engine.php:608
+msgid ""
+"The renamed folder is no longer on the filesystem and cannot be rolled back."
+msgstr ""
+"Folderul redenumit nu mai este pe sistemul de fișiere și nu poate fi "
+"restaurat prin rollback."
+
+#: includes/REST/SMC__Attachments_Controller.php:90
+msgid "Ids of the attachments to move."
+msgstr "ID-urile fișierelor de mutat."
+
+#: includes/REST/SMC__Attachments_Controller.php:101
+msgid "Id of the destination folder (0 = uploads root)."
+msgstr "ID-ul folderului destinație (0 = rădăcina încărcărilor)."
+
+#: includes/REST/SMC__Attachments_Controller.php:109
+msgid ""
+"Whether translations of the selected attachments move along. Defaults to the "
+"plugin setting."
+msgstr ""
+"Dacă traducerile fișierelor alese se mută odată cu ele. Implicit, setarea "
+"pluginului."
+
+#: includes/REST/SMC__Attachments_Controller.php:133
+msgid ""
+"Moving more than one attachment at once requires the bulk move permission."
+msgstr ""
+"Mutarea a mai mult de un fișier odată necesită permisiunea de mutare în masă."
+
+#: includes/REST/SMC__Folders_Controller.php:62
+msgid "Id of the parent folder (0 = uploads root)."
+msgstr "ID-ul folderului părinte (0 = rădăcina încărcărilor)."
+
+#: includes/REST/SMC__Folders_Controller.php:77
+msgid "Name of the new folder."
+msgstr "Numele noului folder."
+
+#: includes/REST/SMC__Folders_Controller.php:98
+msgid "New name for the folder."
+msgstr "Noul nume al folderului."
+
+#: includes/REST/SMC__Folders_Controller.php:224
+msgid "Unique identifier for the folder."
+msgstr "Identificator unic al folderului."
+
+#: includes/REST/SMC__Folders_Controller.php:229
+msgid "Id of the parent folder (0 = uploads root, -1 for Root itself)."
+msgstr ""
+"ID-ul folderului părinte (0 = rădăcina încărcărilor, -1 pentru Rădăcina "
+"însăși)."
+
+#: includes/REST/SMC__Folders_Controller.php:233
+msgid "Folder name (single path segment)."
+msgstr "Numele folderului (un singur segment de cale)."
+
+#: includes/REST/SMC__Folders_Controller.php:237
+msgid ""
+"Path relative to the uploads directory, forward slashes, no leading or "
+"trailing slash."
+msgstr ""
+"Cale relativă la directorul de încărcări, cu slash-uri drepte, fără slash la "
+"început sau la sfârșit."
+
+#: includes/REST/SMC__Folders_Controller.php:242
+msgid "Folder status."
+msgstr "Starea folderului."
+
+#: includes/REST/SMC__Folders_Controller.php:247
+msgid "Number of direct child folders."
+msgstr "Numărul de foldere copil directe."
+
+#: includes/REST/SMC__Folders_Controller.php:287
+msgid "The requested folder does not exist."
+msgstr "Folderul cerut nu există."
+
+#: includes/REST/SMC__Operations_Controller.php:106
+msgid "Maximum number of items to process in this call."
+msgstr "Numărul maxim de elemente de procesat în acest apel."
+
+#: includes/REST/SMC__Operations_Controller.php:118
+msgid "Soft time budget for this call, in seconds."
+msgstr "Buget de timp orientativ pentru acest apel, în secunde."
+
+#: includes/REST/SMC__Operations_Controller.php:183
+msgid "This operation belongs to another user."
+msgstr "Această operațiune aparține altui utilizator."
+
+#: includes/REST/SMC__Operations_Controller.php:288
+msgid "The requested operation cannot be driven by the run loop."
+msgstr "Operațiunea cerută nu poate fi rulată de bucla de execuție."
+
+#: includes/REST/SMC__Sync_Controller.php:52
+msgid "Sync phase to run: directory discovery or attachment indexing."
+msgstr ""
+"Faza de sincronizare de rulat: descoperirea directoarelor sau indexarea "
+"fișierelor."
+
+#: includes/REST/SMC__Sync_Controller.php:57
+msgid "Resume cursor for the directory discovery phase."
+msgstr "Cursor de reluare pentru faza de descoperire a directoarelor."
+
+#: includes/REST/SMC__Sync_Controller.php:62
+msgid "Resume keyset id for the attachment indexing phase."
+msgstr "ID de reluare (keyset) pentru faza de indexare a fișierelor."
+
+#: includes/REST/SMC__Sync_Controller.php:69
+msgid "Identifier of the running sync operation."
+msgstr "Identificatorul operațiunii de sincronizare în curs."
+
+#: includes/REST/SMC__Sync_Controller.php:74
+msgid ""
+"Reconciliation subphase: missing attachment files or unregistered disk files."
+msgstr ""
+"Subfaza reconcilierii: fișiere de atașament lipsă sau fișiere de pe disc "
+"neînregistrate."
+
+#: includes/REST/SMC__Thumbnails_Controller.php:99
+msgid ""
+"You are not allowed to regenerate thumbnails for these items, or to delete "
+"unregistered sizes."
+msgstr ""
+"Nu aveți dreptul să regenerați miniaturi pentru aceste elemente sau să "
+"ștergeți dimensiuni neînregistrate."
+
+#: includes/REST/SMC__Thumbnails_Controller.php:113
+msgid ""
+"Only an administrator, or the user who started it, may cancel this "
+"regeneration queue."
+msgstr ""
+"Doar un administrator sau utilizatorul care a pornit-o poate anula această "
+"coadă de regenerare."
+
+#. translators: %s: HTTP transport error message.
+#: includes/Rewrite/SMC__Health_Check.php:136
+#, php-format
+msgid "The loopback probe request failed: %s"
+msgstr "Cererea de probă loopback a eșuat: %s"
+
+#: includes/Rewrite/SMC__Health_Check.php:153
+msgid "The 404→301 redirect net answered the probe correctly."
+msgstr "Plasa de redirecționare 404→301 a răspuns corect la probă."
+
+#: includes/Rewrite/SMC__Health_Check.php:161
+msgid ""
+"A permanent redirect was returned, but it did not point at the probe target "
+"— another redirect layer answered instead of the media manager."
+msgstr ""
+"A fost returnată o redirecționare permanentă, dar nu spre ținta probei — a "
+"răspuns alt strat de redirecționare, nu managerul media."
+
+#. translators: %d: HTTP status code the probe received.
+#: includes/Rewrite/SMC__Health_Check.php:170
+#, php-format
+msgid ""
+"Requests for missing upload files do not reach the redirect handler (HTTP "
+"%d) — the web server answers them directly, so old URLs would break after a "
+"move."
+msgstr ""
+"Cererile pentru fișiere de încărcare lipsă nu ajung la handlerul de "
+"redirecționare (HTTP %d) — serverul web le răspunde direct, deci URL-urile "
+"vechi s-ar rupe după o mutare."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:218
+#: includes/Rewrite/SMC__Reference_Rewriter.php:294
+msgid "The requested reference rewrite operation could not be found."
+msgstr "Operațiunea de rescriere a referințelor cerută nu a fost găsită."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:300
+msgid "This rewrite operation is still running and cannot be rolled back yet."
+msgstr ""
+"Această operațiune de rescriere încă rulează și nu poate fi încă anulată "
+"prin rollback."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:427
+msgid "The rewrite rollback snapshot is incomplete."
+msgstr "Instantaneul pentru rollback-ul rescrierii este incomplet."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:443
+#: includes/Rewrite/SMC__Reference_Rewriter.php:808
+msgid "This value changed after the rewrite, so rollback was refused."
+msgstr ""
+"Această valoare s-a schimbat după rescriere, deci rollback-ul a fost refuzat."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:455
+msgid "The original value could not be restored exactly."
+msgstr "Valoarea originală nu a putut fi restaurată exact."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:845
+msgid "The reference rewrite could not be stored."
+msgstr "Rescrierea referințelor nu a putut fi salvată."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:935
+msgid ""
+"Run a fresh reference rewrite dry-run with the same limit before applying "
+"changes."
+msgstr ""
+"Rulați o nouă simulare a rescrierii referințelor, cu aceeași limită, înainte "
+"de a aplica schimbările."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:942
+msgid "The reference rewrite operation could not be created."
+msgstr "Operațiunea de rescriere a referințelor nu a putut fi creată."
+
+#: includes/Rewrite/SMC__Reference_Rewriter.php:949
+msgid "The reference rewrite target no longer exists."
+msgstr "Ținta rescrierii referințelor nu mai există."
+
+#: includes/Security/SMC__Capabilities.php:53
+msgid "You are not allowed to do this with one or more of the selected items."
+msgstr ""
+"Nu aveți dreptul să faceți aceasta cu unul sau mai multe dintre elementele "
+"alese."
+
+#: includes/Security/SMC__Folder_Name_Sanitizer.php:55
+msgid ""
+"Folder names may only contain letters, numbers, spaces and the characters . "
+"- _ ( ) , and cannot end with a dot or a space."
+msgstr ""
+"Numele folderelor pot conține doar litere, cifre, spații și caracterele . - "
+"_ ( ) , și nu pot să se termine cu punct sau spațiu."
+
+#: includes/Security/SMC__Path_Validator.php:114
+msgid "The folder must be located inside the uploads directory."
+msgstr "Folderul trebuie să se afle în directorul de încărcări."
+
+#: smcstylus-media-manager.php:43
+msgid "SMCStylus Media Manager requires PHP 8.1+ and WordPress 6.5+."
+msgstr "SMCStylus Media Manager necesită PHP 8.1+ și WordPress 6.5+."
+
+#: smcstylus-media-manager.php:55
+msgid ""
+"SMCStylus Media Manager cannot load: vendor/autoload.php is missing. Run "
+"\"composer install\" in the plugin directory, or install a release build."
+msgstr ""
+"SMCStylus Media Manager nu se poate încărca: lipsește vendor/autoload.php. "
+"Rulați „composer install” în directorul pluginului sau instalați o versiune "
+"de lansare."
+
+#: src/media-library/App.js:324
+msgid ""
+"Scans uploads, refreshes folder assignments, and reports missing or "
+"unregistered files. Media files are not moved or deleted."
+msgstr ""
+"Scanează încărcările, reîmprospătează alocările în foldere și raportează "
+"fișierele lipsă sau neînregistrate. Fișierele media nu sunt mutate sau "
+"șterse."
+
+#: src/media-library/App.js:336
+msgid "Folders"
+msgstr "Foldere"
+
+#: src/media-library/App.js:353
+msgid "Scanning…"
+msgstr "Se scanează…"
+
+#: src/media-library/App.js:389
+msgid "Dismiss error"
+msgstr "Închide eroarea"
+
+#. translators: 1: missing file count, 2: unregistered file count.
+#: src/media-library/App.js:400
+msgid "Reconciliation: %1$d missing, %2$d unregistered."
+msgstr "Reconciliere: %1$d lipsă, %2$d neînregistrate."
+
+#: src/media-library/App.js:410
+msgid "Nightly reconciliation is running."
+msgstr "Reconcilierea de noapte rulează."
+
+#: src/media-library/App.js:415
+msgid "The last nightly reconciliation failed."
+msgstr "Ultima reconciliere de noapte a eșuat."
+
+#. translators: %s: UTC reconciliation timestamp.
+#: src/media-library/App.js:422
+msgid "Last reconciled: %s UTC"
+msgstr "Ultima reconciliere: %s UTC"
+
+#: src/media-library/App.js:428
+msgid "No reconciliation has completed yet."
+msgstr "Nicio reconciliere nu s-a încheiat încă."
+
+#: src/media-library/App.js:442
+msgid "Download CSV"
+msgstr "Descarcă CSV"
+
+#: src/media-library/App.js:490
+msgid "Loading folders…"
+msgstr "Se încarcă folderele…"
+
+#: src/media-library/FolderTree.js:66
+msgid "Attachments directly in the uploads root"
+msgstr "Fișiere direct în rădăcina încărcărilor"
+
+#: src/media-library/FolderTree.js:70
+msgid "Attachments in this folder and its subfolders"
+msgstr "Fișiere din acest folder și din subfolderele lui"
+
+#. translators: %s: folder name.
+#: src/media-library/FolderTree.js:133
+msgid "Delete the empty folder \"%s\"?"
+msgstr "Ștergeți folderul gol „%s”?"
+
+#: src/media-library/FolderTree.js:165
+msgid "Collapse"
+msgstr "Restrânge"
+
+#: src/media-library/FolderTree.js:166
+msgid "Expand"
+msgstr "Extinde"
+
+#: src/media-library/FolderTree.js:205
+msgid "New subfolder"
+msgstr "Subfolder nou"
+
+#: src/media-library/FolderTree.js:219
+msgid "Rename folder"
+msgstr "Redenumește folderul"
+
+#: src/media-library/FolderTree.js:233
+msgid "Delete folder"
+msgstr "Șterge folderul"
+
+#: src/media-library/FolderTree.js:253
+msgid "Folder name"
+msgstr "Numele folderului"
+
+#: src/media-library/FolderTree.js:266
+msgid "Create"
+msgstr "Creează"
+
+#: src/media-library/FolderTree.js:267
+msgid "Rename"
+msgstr "Redenumește"
+
+#: src/media-library/FolderTree.js:274 src/media-library/OperationsPanel.js:235
+#: src/thumbnail-regenerator/index.js:78
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/media-library/OperationsPanel.js:110
+msgid "rewritten"
+msgstr "rescrise"
+
+#: src/media-library/OperationsPanel.js:111
+msgid "moved"
+msgstr "mutate"
+
+#: src/media-library/OperationsPanel.js:112
+msgid "failed"
+msgstr "eșuate"
+
+#: src/media-library/OperationsPanel.js:113
+msgid "rolled back"
+msgstr "restaurate prin rollback"
+
+#: src/media-library/OperationsPanel.js:114
+msgid "skipped"
+msgstr "sărite"
+
+#: src/media-library/OperationsPanel.js:126
+msgid "URL rewrite"
+msgstr "Rescriere URL"
+
+#: src/media-library/OperationsPanel.js:127
+msgid "Move operation"
+msgstr "Operațiune de mutare"
+
+#: src/media-library/OperationsPanel.js:134
+msgid "Dismiss operation status"
+msgstr "Închide starea operațiunii"
+
+#: src/media-library/OperationsPanel.js:148
+msgid "Cancelling safely…"
+msgstr "Se anulează în siguranță…"
+
+#. translators: 1: planned references, 2: total references.
+#: src/media-library/OperationsPanel.js:152
+msgid "Planning references… %1$d / %2$d"
+msgstr "Se planifică referințele… %1$d / %2$d"
+
+#. translators: 1: rewritten references, 2: total references.
+#: src/media-library/OperationsPanel.js:162
+msgid "Rewriting… %1$d / %2$d"
+msgstr "Se rescriu… %1$d / %2$d"
+
+#. translators: 1: processed items, 2: total items.
+#: src/media-library/OperationsPanel.js:171
+msgid "Moving… %1$d / %2$d"
+msgstr "Se mută… %1$d / %2$d"
+
+#. translators: %d: progress percentage.
+#: src/media-library/OperationsPanel.js:183
+msgid "%d%% complete"
+msgstr "%d%% finalizat"
+
+#. translators: %d: estimated seconds remaining.
+#: src/media-library/OperationsPanel.js:194
+msgid "about %d seconds left"
+msgstr "aproximativ %d secunde rămase"
+
+#: src/media-library/OperationsPanel.js:204
+msgid "Nothing to rewrite."
+msgstr "Nu e nimic de rescris."
+
+#: src/media-library/OperationsPanel.js:205
+msgid "Nothing to move."
+msgstr "Nu e nimic de mutat."
+
+#. translators: 1: rolled back items, 2: failed items.
+#: src/media-library/OperationsPanel.js:217
+msgid "Rollback: %1$d rolled back, %2$d failed."
+msgstr "Rollback: %1$d restaurate, %2$d eșuate."
+
+#: src/media-library/OperationsPanel.js:246
+msgid "Resuming…"
+msgstr "Se reia…"
+
+#: src/media-library/OperationsPanel.js:247
+msgid "Resume"
+msgstr "Reia"
+
+#: src/media-library/OperationsPanel.js:258
+msgid "Rolling back…"
+msgstr "Se face rollback…"
+
+#: src/media-library/OperationsPanel.js:259
+msgid "Rollback"
+msgstr "Rollback"
+
+#: src/media-modal/FolderFilter.js:90
+msgid "Filter by media folder"
+msgstr "Filtrează după folderul media"
+
+#: src/media-modal/FolderFilter.js:114
+msgid "Upload to folder"
+msgstr "Încarcă în folder"
+
+#: src/media-modal/FolderFilter.js:120
+msgid "Upload to: default location"
+msgstr "Încarcă în: locația implicită"
+
+#: src/store/index.js:329
+msgid "Folder sync stalled without advancing and was aborted."
+msgstr "Sincronizarea folderelor s-a blocat fără să avanseze și a fost oprită."
+
+#: src/store/index.js:336
+msgid "Folder sync exceeded the maximum number of batches and was aborted."
+msgstr ""
+"Sincronizarea folderelor a depășit numărul maxim de loturi și a fost oprită."
+
+#: src/store/index.js:468
+msgid ""
+"The URL rewrite is still queued in the background. Resume it to continue "
+"processing and monitoring."
+msgstr ""
+"Rescrierea URL-urilor este încă în coadă, în fundal. Reluați-o pentru a "
+"continua procesarea și monitorizarea."
+
+#: src/store/index.js:472
+msgid ""
+"The move operation is still queued in the background. Resume it to continue "
+"processing and monitoring."
+msgstr ""
+"Operațiunea de mutare este încă în coadă, în fundal. Reluați-o pentru a "
+"continua procesarea și monitorizarea."
+
+#: src/store/index.js:489
+msgid ""
+"The URL rewrite exceeded the monitoring limit and continues in the "
+"background."
+msgstr ""
+"Rescrierea URL-urilor a depășit limita de monitorizare și continuă în fundal."
+
+#: src/store/index.js:493
+msgid ""
+"The move operation exceeded the monitoring limit and continues in the "
+"background."
+msgstr ""
+"Operațiunea de mutare a depășit limita de monitorizare și continuă în fundal."
+
+#: src/thumbnail-regenerator/index.js:29
+msgid "Could not read the queue status."
+msgstr "Starea cozii nu a putut fi citită."
+
+#: src/thumbnail-regenerator/index.js:49
+msgid "Could not start thumbnail regeneration."
+msgstr "Regenerarea miniaturilor nu a putut porni."
+
+#: src/thumbnail-regenerator/index.js:61
+msgid "Could not cancel thumbnail regeneration."
+msgstr "Regenerarea miniaturilor nu a putut fi anulată."
+
+#: src/thumbnail-regenerator/index.js:72
+msgid "%d selected image is ready."
+msgid_plural "%d selected images are ready."
+msgstr[0] "%d imagine selectată este gata."
+msgstr[1] "%d imagini selectate sunt gata."
+msgstr[2] "%d de imagini selectate sunt gata."
+
+#: src/thumbnail-regenerator/index.js:72
+msgid "Regenerate all supported images in the Media Library."
+msgstr "Regenerează toate imaginile acceptate din Biblioteca Media."
+
+#: src/thumbnail-regenerator/index.js:73
+msgid "Only missing or changed sizes"
+msgstr "Doar dimensiunile lipsă sau modificate"
+
+#: src/thumbnail-regenerator/index.js:75
+msgid "Delete unregistered metadata sizes"
+msgstr "Șterge dimensiunile neînregistrate din metadate"
+
+#: src/thumbnail-regenerator/index.js:77
+msgid "Start regeneration"
+msgstr "Pornește regenerarea"
+
+#: src/thumbnail-regenerator/index.js:77
+msgid "Regenerate all images"
+msgstr "Regenerează toate imaginile"
+
+#: src/thumbnail-regenerator/index.js:82
+msgid ""
+"%1$d of %2$d processed; %3$d generated, %4$d skipped, %5$d deleted, %6$d "
+"failed. Status: %7$s."
+msgstr ""
+"%1$d din %2$d procesate; %3$d generate, %4$d sărite, %5$d șterse, %6$d "
+"eșuate. Stare: %7$s."
+
+#~ msgid "Provide --to-folder=<id>."
+#~ msgstr "Indicați --to-folder=<id>."

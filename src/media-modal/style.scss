@@ -1,0 +1,26 @@
+/**
+ * SMCStylus Media Manager – Media modal styles.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   GPL-2.0-or-later, see the LICENSE file
+ * @link      https://github.com/smcstylus/wp-plugin-media-manager
+ */
+
+/**
+ * Modal toolbar folder controls. The mount div sits among core's floated
+ * toolbar children (attachment-filters selects), so it floats the same way
+ * and inherits the toolbar's vertical rhythm.
+ */
+.smc__media-manager__modal-filter {
+	float: left;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 11px 10px 0 0;
+
+	select {
+		max-width: 160px;
+		margin: 0;
+	}
+}

@@ -1,0 +1,28 @@
+{
+  "name": "smcstylus-media-manager",
+  "version": "1.5.2",
+  "description": "Admin bundles for the SMCStylus Media Manager WordPress plugin.",
+  "license": "GPL-2.0-or-later",
+  "author": "Mihai Calin Simion <simion.mihai.calin@gmail.com> (https://smcstylus.com)",
+  "private": true,
+  "packageManager": "npm@11.17.0",
+  "engines": {
+    "node": ">=24.19.0 <25",
+    "npm": ">=11.17.0 <12"
+  },
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "test:js": "wp-scripts test-unit-js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.0",
+    "@wordpress/scripts": "^30.0.0",
+    "@wordpress/data": "^10.0.0",
+    "@wordpress/api-fetch": "^7.0.0",
+    "@wordpress/element": "^6.0.0",
+    "@wordpress/url": "^4.0.0",
+    "@wordpress/i18n": "^5.0.0"
+  }
+}
