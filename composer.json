@@ -3,15 +3,20 @@
   "description": "Provides physical media folder management for the WordPress Media Library.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "homepage": "https://github.com/smcstylus/wp-plugin-media-manager",
   "authors": [
     {
-      "name": "Mihai Calin Simion",
-      "email": "simion.mihai.calin@gmail.com",
-      "homepage": "https://smcstylus.com"
+      "name": "Mihai-Călin SIMION",
+      "email": "smcstylus@gmail.com",
+      "homepage": "https://www.smcstylus.com",
+      "role": "Developer"
     }
   ],
+  "support": {
+    "issues": "https://github.com/smcstylus/wp-plugin-media-manager/issues",
+    "source": "https://github.com/smcstylus/wp-plugin-media-manager"
+  },
   "require": {
     "php": ">=8.1"
   },

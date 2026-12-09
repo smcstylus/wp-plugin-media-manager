@@ -2,8 +2,8 @@
 /**
  * SMCStylus Media Manager – Refuses a move before the first byte is copied when the disk cannot hold a full duplicate of the manifest (the sacred ordering keeps source AND copy on disk simultaneously until delete-last).
  *
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-media-manager
  * @package   SMCStylusMediaManager

@@ -1,9 +1,13 @@
 {
   "name": "smcstylus-media-manager",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Admin bundles for the SMCStylus Media Manager WordPress plugin.",
   "license": "GPL-2.0-or-later",
-  "author": "Mihai Calin Simion <simion.mihai.calin@gmail.com> (https://smcstylus.com)",
+  "author": {
+    "name": "Mihai-Călin SIMION",
+    "email": "smcstylus@gmail.com",
+    "url": "https://www.smcstylus.com"
+  },
   "private": true,
   "packageManager": "npm@11.17.0",
   "engines": {

@@ -2,8 +2,8 @@
 /**
  * SMCStylus Media Manager – Read-only Help/API reference under Media.
  *
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-media-manager
  * @package   SMCStylusMediaManager
@@ -51,15 +51,15 @@ final class SMC__Help_Page {
 					</tr>
 					<tr>
 						<th scope="row"><?php echo esc_html__( 'Author', 'smcstylus-media-manager' ); ?></th>
-						<td><?php echo esc_html( 'Mihai Calin SIMION' ); ?></td>
+						<td><?php echo esc_html( 'Mihai-Călin SIMION' ); ?></td>
 					</tr>
 					<tr>
 						<th scope="row"><?php echo esc_html__( 'Website', 'smcstylus-media-manager' ); ?></th>
-						<td><a href="<?php echo esc_url( 'https://smcstylus.com' ); ?>"><?php echo esc_html( 'https://smcstylus.com' ); ?></a></td>
+						<td><a href="<?php echo esc_url( 'https://www.smcstylus.com' ); ?>"><?php echo esc_html( 'https://www.smcstylus.com' ); ?></a></td>
 					</tr>
 					<tr>
 						<th scope="row"><?php echo esc_html__( 'Support', 'smcstylus-media-manager' ); ?></th>
-						<td><a href="<?php echo esc_url( 'mailto:simion.mihai.calin@gmail.com' ); ?>"><?php echo esc_html( 'simion.mihai.calin@gmail.com' ); ?></a></td>
+						<td><a href="<?php echo esc_url( 'mailto:smcstylus@gmail.com' ); ?>"><?php echo esc_html( 'smcstylus@gmail.com' ); ?></a></td>
 					</tr>
 				</tbody>
 			</table>

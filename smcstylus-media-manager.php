@@ -3,20 +3,20 @@
  * Plugin Name:       SMCStylus Media Manager
  * Plugin URI:        https://github.com/smcstylus/wp-plugin-media-manager
  * Description:       Provides physical media folder management for the WordPress Media Library.
- * Version:           1.5.2
+ * Version:           1.5.3
  * Requires at least: 6.5
  * Tested up to:      7.1
  * Requires PHP:      8.1
- * Author:            Mihai Calin Simion
- * Author URI:        https://smcstylus.com
+ * Author:            Mihai-Călin SIMION
+ * Author URI:        https://www.smcstylus.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       smcstylus-media-manager
  * Domain Path:       /languages
  *
  * @package   SMCStylusMediaManager
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-media-manager
  */
@@ -27,7 +27,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SMC__MEDIA_MANAGER_VERSION', '1.5.2' );
+define( 'SMC__MEDIA_MANAGER_VERSION', '1.5.3' );
 define( 'SMC__MEDIA_MANAGER_FILE', __FILE__ );
 define( 'SMC__MEDIA_MANAGER_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SMC__MEDIA_MANAGER_URL', plugin_dir_url( __FILE__ ) );

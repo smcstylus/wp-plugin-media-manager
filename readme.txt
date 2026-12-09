@@ -4,7 +4,7 @@ Tags: media, folders, webp, svg, thumbnails
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.5.2
+Stable tag: 1.5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,9 @@ Old URLs keep working through 301 redirects, and references in content and seria
 5. Use Scan Library to build or refresh the folder index.
 
 == Changelog ==
+
+= 1.5.3 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.5.2 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.

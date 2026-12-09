@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Mihai Calin Simion
+# Copyright (C) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
@@ -36,13 +36,13 @@ msgstr "Gestionează foldere fizice de media pentru Biblioteca Media WordPress."
 
 #. Author of the plugin
 #: smcstylus-media-manager.php
-msgid "Mihai Calin Simion"
-msgstr "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
+msgstr "Mihai-Călin SIMION"
 
 #. Author URI of the plugin
 #: smcstylus-media-manager.php
-msgid "https://smcstylus.com"
-msgstr "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
+msgstr "https://www.smcstylus.com"
 
 #: includes/Admin/SMC__Help_Page.php:32
 msgid "SMCStylus Media Manager Help"
